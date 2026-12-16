@@ -1,0 +1,11 @@
+{
+  "name": "bnl-bot",
+  "version": "1.0.0",
+  "main": "bnl_bot.js",
+  "scripts": {
+    "start": "node bnl_bot.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0"
+  }
+}
